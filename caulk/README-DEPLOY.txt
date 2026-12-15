@@ -11,6 +11,4 @@ DEPLOYMENT INSTRUCTIONS
 WHAT CHANGED IN V3.8:
 All phone number instances (8 total across the page — header, hero,
 quote form, footer, zip-checker result text, and JS error fallback)
-changed from (973) 221-3464 to (848) 207-4572, per request, as a
-temporary rollback until Zoom SMS/texting issue is resolved on the
-973 number. Revert back to 973-221-3464 once that's fixed.
+use (848) 207-4572. The site now uses 848-207-4572 everywhere.
